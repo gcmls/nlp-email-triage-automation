@@ -1,0 +1,11 @@
+subject,body,intent
+Invoice issue,Question about payment for invoice INV-1002,billing
+Password reset,Can't login to my account,support
+New pricing,We want to discuss enterprise pricing,sales
+Refund request,Please refund my last order INV-1003,billing
+Downtime alert,Our app is down and status page shows 500,support
+Demo request,Can we book a demo next week?,sales
+Subscription problem,Payment failed for order ORD-5543,billing
+Feature request,Could you add SSO to your product?,sales
+Unable to access,I forgot my password and need help,support
+Invoice question,When is the due date for INV-2001?,billing
