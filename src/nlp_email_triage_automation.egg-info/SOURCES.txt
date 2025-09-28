@@ -1,0 +1,13 @@
+LICENSE
+README.md
+pyproject.toml
+src/nlp_email/__init__.py
+src/nlp_email/entities.py
+src/nlp_email/replies.py
+src/nlp_email/train.py
+src/nlp_email_triage_automation.egg-info/PKG-INFO
+src/nlp_email_triage_automation.egg-info/SOURCES.txt
+src/nlp_email_triage_automation.egg-info/dependency_links.txt
+src/nlp_email_triage_automation.egg-info/requires.txt
+src/nlp_email_triage_automation.egg-info/top_level.txt
+tests/test_api.py
